@@ -1,0 +1,70 @@
+# Fetchable sources for the weekly intelligence agent (Phase 1 scan).
+# Human-curated list in sources.md; this file adds URLs the agent can WebFetch or RSS-read.
+# Update when URLs break or vendors reorganize blogs.
+
+last_updated: 2026-06-29
+
+scan_checklist:
+  hyperscaler:
+    description: One model provider / cloud AI release notes or blog
+    sources:
+      - name: OpenAI News
+        url: https://openai.com/news/
+        type: page
+      - name: Anthropic News
+        url: https://www.anthropic.com/news
+        type: page
+      - name: Microsoft AI Blog
+        url: https://blogs.microsoft.com/ai/
+        type: page
+      - name: Google Cloud AI Blog
+        url: https://cloud.google.com/blog/products/ai-machine-learning
+        type: page
+      - name: AWS Machine Learning Blog
+        url: https://aws.amazon.com/blogs/machine-learning/
+        type: page
+
+  data_platform:
+    description: One data/AI platform (lakehouse, warehouse AI)
+    sources:
+      - name: Databricks Blog
+        url: https://www.databricks.com/blog
+        type: page
+      - name: Snowflake Blog
+        url: https://www.snowflake.com/en/blog/
+        type: page
+
+  governance:
+    description: Standards, regulation, enterprise adoption research
+    sources:
+      - name: NIST AI RMF
+        url: https://www.nist.gov/itl/ai-risk-management-framework
+        type: page
+      - name: EU AI Act
+        url: https://artificialintelligenceact.eu/
+        type: page
+      - name: MIT Sloan Management Review - AI
+        url: https://sloanreview.mit.edu/topic/artificial-intelligence/
+        type: page
+
+  practitioner:
+    description: Engineering depth, benchmarks, practitioner discourse
+    sources:
+      - name: Latent Space
+        url: https://www.latent.space/
+        type: page
+      - name: Papers With Code - latest
+        url: https://paperswithcode.com/
+        type: page
+
+# Not agent-fetchable — user provides in prompt or engagement-inbox.md
+manual_only:
+  - Gartner / Forrester (paywalled)
+  - McKinsey / BCG / Deloitte reports (often PDF / gated)
+  - Own client engagements
+
+scan_rules:
+  max_deep_reads: 3
+  max_signals: 5
+  skip_opinion_without_primary_source: true
+  required_per_signal: [url, title, date_if_available]

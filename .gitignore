@@ -1,0 +1,6 @@
+.DS_Store
+*.local
+.env
+intelligence/mckinsey/*.pdf
+.cursor/
+

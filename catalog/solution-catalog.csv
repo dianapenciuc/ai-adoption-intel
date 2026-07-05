@@ -1,0 +1,18 @@
+id,name,category,type,deployment,best_fit_context,weak_fit_context,data_prerequisites,lock_in_risk,cost_driver,confidence,last_reviewed,notes
+azure-openai,Azure OpenAI Service,model_api,hyperscaler,vpc,Microsoft-centric enterprise regulated AI,No Azure commitment,Classification policy VPC networking,M,tokens + PTU,researched,2026-06-29,Private endpoints EU data residency options
+aws-bedrock,AWS Bedrock,model_api,hyperscaler,vpc,AWS-native multi-model API strategy,No AWS footprint,IAM guardrails model access policies,M,tokens + provisioned,researched,2026-06-29,Good model variety agents via Bedrock Agents
+vertex-ai,Google Vertex AI,model_api,hyperscaler,vpc,GCP data analytics + Gemini stack,Multi-cloud without GCP,BigQuery integration IAM,M,tokens + endpoints,researched,2026-06-29,
+databricks-ai,Databricks AI / Agent Framework,platform,data_platform,hybrid,Strong lakehouse team unified governance,No data engineering capacity,Unity Catalog quality pipelines,M,DBU + inference,researched,2026-06-29,Mosaic AI agents vector search
+snowflake-cortex,Snowflake Cortex,platform,data_platform,saas,Analytics-first AI on curated warehouse,Siloed non-warehouse data,Snowflake governance role model,M,credits + AI functions,researched,2026-06-29,
+m365-copilot,Microsoft 365 Copilot,saas,hyperscaler,saas,M365 knowledge worker productivity,Non-M365 shops custom workflows,SharePoint ACLs M365 E3/E5,H,per-seat,researched,2026-06-29,Fast adoption limited customization
+copilot-studio,Microsoft Copilot Studio,agent,hyperscaler,saas,Low-code agents on M365 Dataverse,Complex multi-model custom graphs,Dataverse connectors governance,M,per-message + capacity,researched,2026-06-29,
+langgraph,LangGraph,framework,framework,hybrid,Custom agent orchestration engineering team,No ML engineers,Eval traces tool APIs,L,engineering + tokens,researched,2026-06-29,Pair with Langfuse or similar
+semantic-kernel,Semantic Kernel,framework,framework,hybrid,.NET/Azure shops plugin architecture,Non-Microsoft stack,Plugin design observability,L,engineering + tokens,researched,2026-06-29,
+llamaindex,LlamaIndex,framework,framework,hybrid,RAG pipelines data apps,Simple Q&A only,Document pipeline eval,L,engineering + tokens,researched,2026-06-29,
+n8n,n8n,automation,oss,hybrid,Workflow automation with LLM nodes,Heavy agent reasoning needs,Self-host secrets management,L,infra + seats,researched,2026-06-29,Good hybrid pattern
+glean,Glean,rag,saas,saas,Enterprise search across SaaS silos,Strict on-prem only,SSO connector admin,H,per-user,researched,2026-06-29,
+collibra,Collibra,governance,saas,saas,Data governance program AI readiness,Tool without operating model,Stewards policies workflows,M,platform seats,researched,2026-06-29,Policy not product alone
+purview,Microsoft Purview,governance,hyperscaler,hybrid,Microsoft stack classification lineage,Non-Azure data estates,Scanner config classification,M,capacity,researched,2026-06-29,
+pgvector,pgvector,vector_db,oss,hybrid,Postgres shops simple vector needs,Massive scale low latency,L,infra,researched,2026-06-29,Good pilot default
+qdrant,Qdrant,vector_db,oss,hybrid,Dedicated vector performance filtering,Want zero new infra,L,infra cloud,researched,2026-06-29,
+ollama,Ollama,model_api,oss,on_prem,Local dev air-gapped POC,Production scale SLA,L,hardware,researched,2026-06-29,Not production platform alone
